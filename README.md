@@ -104,7 +104,7 @@
 我们研究了很多方案，最后选择把飞书绩效和多维表格接起来，把最难的数据整理让系统自行完成，然后让 AI 先把几方说法放在一起做分析，找出哪里没说到一块儿，再把前几轮反复提到的事拎出来，供 HR 和主管核对。
 
 <p align="center">
-<img src="./assets/original/08-performance-conversation.png" width="70%" alt="我们在多维表格里给主管配的「上级沟通建议」"><br>
+<a href="https://bytedance.larkoffice.com/docx/SBAGdAy7soFUHHxyJwWcsRssnoh#doxcngQRaCaE8wGmFtBiBQiDbVc">在飞书看原图</a><br>
 <sub>我们在多维表格里给主管配的「上级沟通建议」</sub>
 </p>
 
@@ -211,7 +211,7 @@ HR 同学每天翻翻网站里的「HR AI 新闻」，几分钟就能知道同�
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-<img src="./assets/original/14-hr-workshop.jpg" width="100%" alt="在爱奇艺，聊 AI 能帮 HR 什么忙"><br>
+<a href="https://bytedance.larkoffice.com/docx/SBAGdAy7soFUHHxyJwWcsRssnoh#doxcnwtO7U1NKB9Mhj6qswXBC7e">在飞书看原图</a><br>
 <sub>在爱奇艺，聊 AI 能帮 HR 什么忙</sub>
     </td>
     <td width="50%" align="center" valign="top">
@@ -232,11 +232,11 @@ HR 同学每天翻翻网站里的「HR AI 新闻」，几分钟就能知道同�
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-<img src="./assets/original/16-chro-workshop.png" width="100%" alt="9 月 17 日，北京 · CHRO 实战训练营"><br>
+<a href="https://bytedance.larkoffice.com/docx/SBAGdAy7soFUHHxyJwWcsRssnoh#doxcnACp3poCU33hnxoDrD6YaNe">在飞书看原图</a><br>
 <sub>9 月 17 日，北京 · CHRO 实战训练营</sub>
     </td>
     <td width="50%" align="center" valign="top">
-<img src="./assets/original/17-stories-on-screen.png" width="100%" alt="7 月给自己做的小网站，投上了会场的大屏幕"><br>
+<a href="https://bytedance.larkoffice.com/docx/SBAGdAy7soFUHHxyJwWcsRssnoh#doxcn2GhbmtMNLT7dPCe1PoHQzb">在飞书看原图</a><br>
 <sub>7 月给自己做的小网站，投上了会场的大屏幕</sub>
     </td>
   </tr>
@@ -267,7 +267,7 @@ HR 同学每天翻翻网站里的「HR AI 新闻」，几分钟就能知道同�
 <sub>得物仓库，为您服务</sub>
     </td>
     <td width="50%" align="center" valign="top">
-<img src="./assets/original/19-warehouse-team.jpg" width="100%" alt="跟得物 HR 上了三天班"><br>
+<a href="https://bytedance.larkoffice.com/docx/SBAGdAy7soFUHHxyJwWcsRssnoh#doxcnuYTKoulTWHiODxNs9iSQyc">在飞书看原图</a><br>
 <sub>跟得物 HR 上了三天班</sub>
     </td>
   </tr>
@@ -292,7 +292,7 @@ HR 同学每天翻翻网站里的「HR AI 新闻」，几分钟就能知道同�
 “上班”解决了很多真问题，三天里陆续来了 20 多位支持一线的 HR 同学，我们从早搞到晚，结束那天，一位得物同学用豆包工作在群里写了一封感谢信，挺让人感动的！
 
 <p align="center">
-<img src="./assets/original/20-workshop-thank-you.png" width="76%" alt="最后一天，得物同学用豆包工作写了一封感谢信"><br>
+<a href="https://bytedance.larkoffice.com/docx/SBAGdAy7soFUHHxyJwWcsRssnoh#HYoVdJ4VaonhmExFbnGcQQIBnOe">在飞书看原图</a><br>
 <sub>最后一天，得物同学用豆包工作写了一封感谢信</sub>
 </p>
 
@@ -332,4 +332,4 @@ HR 同学每天翻翻网站里的「HR AI 新闻」，几分钟就能知道同�
 
 ---
 
-<sub>这是飞书原文的 GitHub 镜像。正文未改写；少数截图中的会议号、内部地址和可识别的同事信息做了局部遮挡。完整原始排版以飞书为准。</sub>
+<sub>这是飞书原文的 GitHub 镜像。正文未改写，配图未打码。部分含工作信息的截图仅在飞书原文中查看。</sub>
