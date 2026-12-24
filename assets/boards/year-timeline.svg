@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="year-timeline-title" aria-describedby="year-timeline-desc" xml:lang="zh-Hans">
+  <title id="year-timeline-title">从给自己做工具，到和团队一起试</title>
+  <desc id="year-timeline-desc">四个节点按月份先后排列：3 月做窝囊费计算器，7 月做 AI 研究员，9 月办 HR 工作坊，12 月到仓库上了三天班。后两个节点标出从自己用到和团队一起试的变化。</desc>
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Heiti SC', system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <text x="96" y="146" text-anchor="start" font-size="54" font-weight="700" fill="#111111" fill-opacity="1">从给自己做工具，到和团队一起试</text>
+    <path d="M96 354H1104 M1093 346L1104 354L1093 362" fill="none" stroke="#111111" stroke-width="1.75" stroke-opacity="1"/>
+    <path d="M192 363V398" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="0.37"/>
+    <circle cx="192" cy="354" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.75" opacity="1"/>
+    <text x="192" y="306" text-anchor="middle" font-size="30" font-weight="500" fill="#111111" fill-opacity="1">3 月</text>
+    <text x="192" y="461" text-anchor="middle" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">窝囊费计算器</text>
+    <path d="M464 363V398" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="0.37"/>
+    <circle cx="464" cy="354" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.75" opacity="1"/>
+    <text x="464" y="306" text-anchor="middle" font-size="30" font-weight="500" fill="#111111" fill-opacity="1">7 月</text>
+    <text x="464" y="461" text-anchor="middle" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">AI 研究员</text>
+    <path d="M736 363V398" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="0.37"/>
+    <circle cx="736" cy="354" r="8" fill="#2F6BFF" stroke="#2F6BFF" stroke-width="1.5" opacity="1"/>
+    <text x="736" y="306" text-anchor="middle" font-size="30" font-weight="500" fill="#111111" fill-opacity="1">9 月</text>
+    <text x="736" y="461" text-anchor="middle" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">HR 工作坊</text>
+    <path d="M1008 363V398" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="0.37"/>
+    <circle cx="1008" cy="354" r="8" fill="#2F6BFF" stroke="#2F6BFF" stroke-width="1.5" opacity="1"/>
+    <text x="1008" y="306" text-anchor="middle" font-size="30" font-weight="500" fill="#111111" fill-opacity="1">12 月</text>
+    <text x="1008" y="461" text-anchor="middle" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">仓库三天</text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="warehouse-decision-title" aria-describedby="warehouse-decision-desc" xml:lang="zh-Hans">
+  <title id="warehouse-decision-title">从一堆数到一句业务问题</title>
+  <desc id="warehouse-decision-desc">把入职、调岗、在册信息按仓、按周逐项核对，聚焦业务想问的：到底还差几个人？这次讨论不看入职率。图中的点仅标记信息类别，不表示数量或计算关系。</desc>
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Heiti SC', system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <text x="96" y="146" text-anchor="start" font-size="54" font-weight="700" fill="#111111" fill-opacity="1">从一堆数到一句业务问题</text>
+    <text x="316" y="253" text-anchor="middle" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">入职</text>
+    <circle cx="299" cy="280" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="299" cy="294" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="316" cy="280" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="316" cy="294" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="333" cy="280" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="333" cy="294" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <text x="544" y="253" text-anchor="middle" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">调岗</text>
+    <circle cx="527" cy="280" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="527" cy="294" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="544" cy="280" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="544" cy="294" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="561" cy="280" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="561" cy="294" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <text x="772" y="253" text-anchor="middle" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">在册</text>
+    <circle cx="755" cy="280" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="755" cy="294" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="772" cy="280" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="772" cy="294" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="789" cy="280" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <circle cx="789" cy="294" r="3.2" fill="#111111" stroke="none" stroke-width="1.5" opacity="0.67"/>
+    <path d="M240 313L454 441H634L848 313" fill="none" stroke="#111111" stroke-width="1.75" stroke-opacity="1"/>
+    <text x="544" y="392" text-anchor="middle" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">按仓、按周核对</text>
+    <path d="M741 377H909" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="0.49" stroke-dasharray="5 7"/>
+    <circle cx="910" cy="377" r="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" opacity="0.58"/>
+    <text x="936" y="390" text-anchor="start" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">入职率</text>
+    <text x="936" y="447" text-anchor="start" font-size="30" font-weight="500" fill="#111111" fill-opacity="0.74">这次不看</text>
+    <path d="M544 441V511 M536 501L544 511L552 501" fill="none" stroke="#111111" stroke-width="1.75" stroke-opacity="1"/>
+    <text x="544" y="596" text-anchor="middle" font-size="54" font-weight="700" fill="#2F6BFF" fill-opacity="1">到底还差几个人？</text>
+  </g>
+</svg>

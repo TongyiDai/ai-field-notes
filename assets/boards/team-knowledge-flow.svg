@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="team-knowledge-flow-title" aria-describedby="team-knowledge-flow-desc" xml:lang="zh-Hans">
+  <title id="team-knowledge-flow-title">个人快了，团队能接着做吗？</title>
+  <desc id="team-knowledge-flow-desc">左边是现状：我和 AI 知道上回怎么定、答案在哪，同事要接手仍得先来问我。右边的虚线是尚未实现的期待：同事能自己找到先前的信息，再接着做。</desc>
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Heiti SC', system-ui, sans-serif" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <text x="96" y="146" text-anchor="start" font-size="54" font-weight="700" fill="#111111" fill-opacity="1">个人快了，团队能接着做吗？</text>
+    <text x="96" y="256" text-anchor="start" font-size="30" font-weight="500" fill="#111111" fill-opacity="1">现在</text>
+    <text x="648" y="256" text-anchor="start" font-size="30" font-weight="600" fill="#2F6BFF" fill-opacity="1">希望做到</text>
+    <text x="96" y="325" text-anchor="start" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">只有我和 AI 知道</text>
+    <text x="648" y="325" text-anchor="start" font-size="40" font-weight="600" fill="#111111" fill-opacity="1">同事找得到、接着做</text>
+    <path d="M596 223V560" fill="none" stroke="#111111" stroke-width="1.5" stroke-opacity="0.19"/>
+    <path d="M170 445C247 372 361 372 438 445 C361 518 247 518 170 445Z" fill="none" stroke="#111111" stroke-width="1.75" stroke-opacity="1"/>
+    <circle cx="170" cy="445" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.75" opacity="1"/>
+    <text x="170" y="550" text-anchor="middle" font-size="30" font-weight="500" fill="#111111" fill-opacity="1">我</text>
+    <circle cx="438" cy="445" r="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.75" opacity="1"/>
+    <text x="438" y="550" text-anchor="middle" font-size="30" font-weight="500" fill="#111111" fill-opacity="1">AI</text>
+    <path d="M648 445H1104" fill="none" stroke="#2F6BFF" stroke-width="1.75" stroke-opacity="1" stroke-dasharray="7 7"/>
+    <path d="M1093 437L1104 445L1093 453" fill="none" stroke="#2F6BFF" stroke-width="1.75" stroke-opacity="1"/>
+    <rect x="742" y="439" width="12" height="12" fill="#FFFFFF" stroke="#2F6BFF" stroke-width="1.75" opacity="1"/>
+    <text x="748" y="550" text-anchor="middle" font-size="30" font-weight="500" fill="#111111" fill-opacity="1">找到</text>
+    <rect x="982" y="439" width="12" height="12" fill="#FFFFFF" stroke="#2F6BFF" stroke-width="1.75" opacity="1"/>
+    <text x="988" y="550" text-anchor="middle" font-size="30" font-weight="500" fill="#111111" fill-opacity="1">接手</text>
+  </g>
+</svg>
